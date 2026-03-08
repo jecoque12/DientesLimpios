@@ -10,9 +10,9 @@ using System.Text;
 
 namespace DientesLimpios.Persistencia
 {
-    public static class RegistroDeServiciosDePersistencia
+    public static class DependencyInjection
     {
-        public static IServiceCollection RegistrarServicios(this IServiceCollection servicios)
+        public static IServiceCollection AgregarServiciosDePersistencia(this IServiceCollection servicios)
         {
             servicios.AddDbContext<DientesLimpiosDbContext>(options =>
                 options.UseSqlServer("name=DientesLimpiosConnectionString"));
